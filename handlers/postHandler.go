@@ -99,7 +99,7 @@ func UpdatePost(c *fiber.Ctx) error {
 	if err := c.BodyParser(&data); err != nil {
 		return responses.Error(c, 400, "invalid json")
 	}
-	updated, err := services.PatchPost(id, data)
+	updated, err := services.UpdatePost(id, data)
 	if err != nil {
 		if err.Error() == "post not found" {
 			return responses.Error(c, 404, "post not found")

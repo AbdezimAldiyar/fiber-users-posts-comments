@@ -93,7 +93,7 @@ func GetPostByUser(userId int) ([]models.Post, error) {
 	return posts, nil
 }
 
-func PatchPost(id int, data map[string]interface{}) (models.Post, error) {
+func UpdatePost(id int, data map[string]interface{}) (models.Post, error) {
 	post, err := GetPostByID(id)
 	if err != nil {
 		return models.Post{}, err

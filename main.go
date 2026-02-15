@@ -14,6 +14,6 @@ func main() {
 
 	routes.UserRoutes(app)
 	routes.PostRoutes(app)
-
+	routes.CommentRoutes(app)
 	app.Listen(":3000")
 }

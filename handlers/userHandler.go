@@ -50,39 +50,6 @@ func UpdateUser(c *fiber.Ctx) error {
 
 // 	users.Delete("/:id", handlers.DeleteUser)
 
-// func DeleteUser(c *fiber.Ctx) error {
-// 	id, err := strconv.Atoi(c.Params("id"))
-// 	if err != nil {
-// 		return responses.Error(c, 400, "invalid id")
-// 	}
-
-// 	err = services.DeleteUser(id)
-// 	if err != nil {
-// 		// если сервис возвращает "user not found" — тогда 404
-// 		if err.Error() == "user not found" {
-// 			return responses.Error(c, 404, "user not found")
-// 		}
-// 		return responses.Error(c, 500, err.Error())
-// 	}
-
-// 	return responses.Success(c, 200)
-// }
-
-// func DeleteUser(c *fiber.Ctx) error {
-// 	id, err := strconv.Atoi(c.Params("id"))
-// 	if err != nil {
-// 		return responses.Error(c, 400, "invalid id")
-// 	}
-
-// 	err = services.DeleteUser(id)
-// 	if err != nil {
-// 		if err.Error() == "user not found" {
-// 			return responses.Error(c, 500, err.Error())
-// 		}
-// 	}
-// 	return responses.Success(c, 200)
-// }
-
 func DeleteUser(c *fiber.Ctx) error {
 	id, err := strconv.Atoi(c.Params("id"))
 	if err != nil {
